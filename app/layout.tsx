@@ -1,19 +1,20 @@
-
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 
 export const metadata: Metadata = {
-  title: "EVRON | Engineered for the Unknown",
-  description:
-    "EVRON — Yeni nesil uzaktan kontrol edilebilir mobil aydınlatma sistemleri.",
-  verification: {
-    google: "YllYWReQcy0-GHey3__O8upIOFPo020cf7RiPMyiC-Q",
+  title: 'EVRON — NIGHT HAWK',
+  description: 'EVRON NIGHT HAWK — hareketli aydınlatma ve akıllı kontrol sistemi.',
+  metadataBase: new URL('https://evron.com.tr'),
+  openGraph: {
+    title: 'EVRON — NIGHT HAWK',
+    description: 'Hareketli aydınlatma ve akıllı kontrol sistemleri.',
+    url: 'https://evron.com.tr',
+    siteName: 'EVRON',
+    type: 'website',
   },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="tr">
       <body>{children}</body>
